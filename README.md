@@ -10,6 +10,7 @@ A comprehensive guide to using Cursor effectively, including best practices, rul
 - [Keyboard Shortcuts](#keyboard-shortcuts)
 - [AI Features](#ai-features)
 - [Troubleshooting](#troubleshooting)
+- [Project Planning](#project-planning)
 - [Contributing](#contributing)
 
 ## 🚀 Getting Started
@@ -40,6 +41,17 @@ See [AI_FEATURES.md](./docs/AI_FEATURES.md) for information about Cursor's AI ca
 ## 🔧 Troubleshooting
 
 See [TROUBLESHOOTING.md](./docs/TROUBLESHOOTING.md) for common issues and solutions.
+
+## 📋 Project Planning
+
+See [planning/README.md](./docs/planning/README.md) for project planning templates and examples.
+
+### Planning Templates
+
+- **[PROJECT_PLANNING.md](./docs/planning/PROJECT_PLANNING.md)**: Strategic planning template with architecture evolution
+- **[PROJECT_PROGRESS.md](./docs/planning/PROJECT_PROGRESS.md)**: Weekly progress tracking template
+- **[QUICK_REFERENCE.md](./docs/planning/QUICK_REFERENCE.md)**: Daily reference guide for development
+- **[social-media/README.md](./docs/planning/social-media/README.md)**: **Complete social media strategy** - Buffer free tier + automation workflow
 
 ## 🤝 Contributing
 
