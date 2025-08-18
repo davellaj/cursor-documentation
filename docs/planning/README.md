@@ -12,9 +12,9 @@ This folder contains project planning templates, progress tracking, and architec
 - **[PROJECT_INSTANCE_TEMPLATE.md](./PROJECT_INSTANCE_TEMPLATE.md)**: How to create project-specific instances in your repos
 - **[EXAMPLE_WORKFLOW.md](./EXAMPLE_WORKFLOW.md)**: Real-world example of using templates during development
 - **[TIME_MANAGEMENT_EXAMPLE.md](./TIME_MANAGEMENT_EXAMPLE.md)**: How to customize time management for your schedule
-- **[social-media/README.md](./social-media/README.md)**: Complete social media strategy overview
-- **[social-media/STRATEGY.md](./social-media/STRATEGY.md)**: Integrating social media with development workflow
-- **[social-media/AUTOMATION.md](./social-media/AUTOMATION.md)**: **Buffer free tier strategy** - Automating social media to minimize daily time investment
+- **[social-media/README.md](./social-media/README.md)**: Complete social media strategy overview (Tuesday-Saturday schedule)
+- **[social-media/STRATEGY.md](./social-media/STRATEGY.md)**: Integrating social media with development workflow (Tuesday-Saturday schedule)
+- **[social-media/AUTOMATION.md](./social-media/AUTOMATION.md)**: **Buffer free tier strategy** - Automating social media to minimize daily time investment (Tuesday-Saturday schedule)
 - **[SUMMARY.md](./SUMMARY.md)**: Overview of how planning docs relate to main Cursor documentation
 
 ### 🏗️ Use Cases

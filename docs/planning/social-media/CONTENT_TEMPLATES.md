@@ -200,7 +200,61 @@ This guide shows you exactly what content to share and what to keep private, ens
 
 ## 🎬 Weekly Content Themes
 
-### **Monday: Remote Work Focus**
+### **Sunday: Monthly Review (Last Sunday of Each Month)**
+
+```markdown
+### Content Ideas
+
+- **Monthly reflection**: "Reflecting on [Month]'s development progress"
+- **Progress assessment**: "Reviewing monthly goals and achievements"
+- **Strategy adjustment**: "Optimizing my approach based on results"
+- **Next month planning**: "Setting goals for [Next Month]"
+
+### Safe Topics
+
+- Monthly progress review and assessment
+- Strategy optimization and refinement
+- Goal setting for upcoming month
+- Learning from monthly results
+```
+
+### **Monday: Strategic Planning Day**
+
+```markdown
+### Content Ideas
+
+- **Strategic planning**: "Planning my development week ahead"
+- **Content preparation**: "Preparing social media content for the week"
+- **Goal setting**: "Setting development priorities for Tuesday-Saturday"
+- **Learning focus**: "Researching new tools and techniques"
+
+### Safe Topics
+
+- Weekly planning and goal setting
+- Content creation and preparation
+- Learning and skill development
+- Strategic thinking and preparation
+```
+
+### **Monday: Monthly Content Planning (First Monday of Each Month)**
+
+```markdown
+### Content Ideas
+
+- **Monthly planning**: "Planning my content strategy for [Month]"
+- **Content themes**: "Setting monthly content focus areas"
+- **Buffer queue**: "Scheduling posts for the entire month"
+- **Strategy refinement**: "Optimizing based on last month's results"
+
+### Safe Topics
+
+- Monthly content strategy and planning
+- Content performance analysis
+- Strategy optimization and refinement
+- Monthly goal setting and planning
+```
+
+### **Tuesday: Remote Work Focus**
 
 ```markdown
 ### Content Ideas
@@ -217,7 +271,7 @@ This guide shows you exactly what content to share and what to keep private, ens
 - Travel + development integration
 ```
 
-### **Tuesday: Women in Tech Focus**
+### **Wednesday: Women in Tech Focus**
 
 ```markdown
 ### Content Ideas
@@ -234,7 +288,7 @@ This guide shows you exactly what content to share and what to keep private, ens
 - Inspiring other women to code
 ```
 
-### **Wednesday: Travel + Development**
+### **Thursday: Travel + Development**
 
 ```markdown
 ### Content Ideas
@@ -251,7 +305,7 @@ This guide shows you exactly what content to share and what to keep private, ens
 - Time management across time zones
 ```
 
-### **Thursday: Entrepreneurship Focus**
+### **Friday: Entrepreneurship Focus**
 
 ```markdown
 ### Content Ideas
@@ -268,7 +322,7 @@ This guide shows you exactly what content to share and what to keep private, ens
 - Building sustainable business models
 ```
 
-### **Friday: Community + Inspiration**
+### **Saturday: Community + Inspiration**
 
 ```markdown
 ### Content Ideas

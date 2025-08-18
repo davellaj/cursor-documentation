@@ -51,7 +51,7 @@ See [planning/README.md](./docs/planning/README.md) for project planning templat
 - **[PROJECT_PLANNING.md](./docs/planning/PROJECT_PLANNING.md)**: Strategic planning template with architecture evolution
 - **[PROJECT_PROGRESS.md](./docs/planning/PROJECT_PROGRESS.md)**: Weekly progress tracking template
 - **[QUICK_REFERENCE.md](./docs/planning/QUICK_REFERENCE.md)**: Daily reference guide for development
-- **[social-media/README.md](./docs/planning/social-media/README.md)**: **Complete social media strategy** - Buffer free tier + automation workflow
+- **[social-media/README.md](./docs/planning/social-media/README.md)**: **Complete social media strategy** - Buffer free tier + automation workflow (Tuesday-Saturday schedule)
 
 ## 🤝 Contributing
 

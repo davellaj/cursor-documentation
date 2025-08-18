@@ -233,9 +233,9 @@ This guide provides platform-specific strategies for Twitter, LinkedIn, and Inst
 ```markdown
 ### Optimal Posting Times
 
-- **Twitter**: 5:30 AM, 9:30 AM (Buffer automated)
-- **LinkedIn**: 5:30 AM, 9:30 AM (Buffer automated)
-- **Instagram**: 5:30-5:45 AM, 7:45-8:00 AM, 9:30-10:00 AM (manual stories)
+- **Twitter**: 5:30 AM, 9:30 AM (Buffer automated, Tuesday-Saturday)
+- **LinkedIn**: 5:30 AM, 9:30 AM (Buffer automated, Tuesday-Saturday)
+- **Instagram**: 5:30-5:45 AM, 7:45-8:00 AM, 9:30-10:00 AM (manual stories, Tuesday-Saturday)
 
 ### Engagement Times
 
@@ -287,6 +287,98 @@ This guide provides platform-specific strategies for Twitter, LinkedIn, and Inst
 - **LinkedIn**: Emphasize business impact, professional growth
 - **Instagram**: Highlight lifestyle, behind-the-scenes, visual content
 ```
+
+## 📅 Weekly Schedule: Tuesday-Saturday Development Week
+
+### **Sunday: Complete Rest Day**
+
+- **No development work**
+- **No social media posting**
+- **Complete rest and recovery**
+- **Family time, travel, hobbies**
+- **Recharge for development week**
+
+### **Monday: Strategic Planning Day**
+
+- **No development work**
+- **Strategic planning**: Review last week, plan next week
+- **Content planning**: Prepare social media content for Tuesday-Saturday
+- **Goal setting**: Define development priorities for the week
+- **Learning**: Watch tutorials, read documentation
+- **Time**: 1-2 hours max, no pressure
+
+### **Tuesday-Saturday: Development + Social Media**
+
+- **5:30-10:00 AM**: Development block + social media + movement
+- **10:00 AM - 6:00 PM**: Work hours (Tuesday-Friday) or personal time (Saturday)
+- **Social media**: 2 Buffer posts + 3-5 Instagram stories daily
+
+## 🏃‍♀️ **Movement Strategy Throughout the Day**
+
+### **Development Block Movement (5:30-10:00 AM)**
+
+- **Standing desk**: 60% of time (2.5 hours)
+- **Sitting breaks**: 40% of time (1.5 hours)
+- **Exercise break**: 15 minutes (7:45-8:00 AM)
+- **Movement breaks**: Every 30 minutes (2-5 minutes)
+
+### **Work Hours Movement (10:00 AM - 6:00 PM)**
+
+- **Standing desk**: 50% of time (4 hours)
+- **Sitting**: 50% of time (4 hours)
+- **Movement breaks**: Every 60 minutes (5 minutes)
+- **Lunch exercise**: 30 minutes (walking, bodyweight circuit, yoga)
+- **Afternoon movement**: 45 minutes (standing + stretching)
+
+### **Evening Movement (6:00-8:00 PM)**
+
+- **6:00-7:00 PM**: Exercise (50 minutes - cardio + strength)
+- **7:00-7:30 PM**: Dinner
+- **7:30-8:00 PM**: Light activities
+- **8:00-9:00 PM**: Wind-down routine
+- **9:00 PM**: Bedtime
+
+## 📊 **Monthly Review Schedule**
+
+### **Monthly Review: Last Sunday of Each Month**
+
+- **Monthly review**: 2-3 hours (progress assessment, analytics, strategy)
+- **Next month planning**: Set monthly goals and content themes
+- **Buffer upgrade assessment**: Evaluate if free tier limits are being hit
+
+### **Monthly Content Planning: First Monday of Each Month**
+
+- **Content themes**: Plan monthly content focus areas
+- **Buffer queue**: Schedule posts for the entire month
+- **Story templates**: Create Instagram story templates
+- **Hashtag strategy**: Research trending hashtags
+
+## 📅 **Example Monthly Schedule (September 2026 Onwards)**
+
+### **September 2026**
+
+- **Sunday, September 29**: Monthly review (2-3 hours)
+- **Monday, September 30**: Monthly content planning (1-2 hours)
+
+### **October 2026**
+
+- **Sunday, October 27**: Monthly review (2-3 hours)
+- **Monday, October 28**: Monthly content planning (1-2 hours)
+
+### **November 2026**
+
+- **Sunday, November 24**: Monthly review (2-3 hours)
+- **Monday, November 25**: Monthly content planning (1-2 hours)
+
+### **December 2026**
+
+- **Sunday, December 29**: Monthly review (2-3 hours)
+- **Monday, December 30**: Monthly content planning (1-2 hours)
+
+### **January 2027**
+
+- **Sunday, January 26**: Monthly review (2-3 hours)
+- **Monday, January 27**: Monthly content planning (1-2 hours)
 
 ## 🚀 Getting Started with Each Platform
 
